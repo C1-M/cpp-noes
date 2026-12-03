@@ -139,12 +139,16 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="1.cpp" />
     <ClCompile Include="C++_6.cpp" />
     <ClCompile Include="C++_basics_2.cpp" />
     <ClCompile Include="C++_basics_1.cpp" />
     <ClCompile Include="C++_basics_3.cpp" />
     <ClCompile Include="C++_basics_4.cpp" />
     <ClCompile Include="C++_basics_5.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="text.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
