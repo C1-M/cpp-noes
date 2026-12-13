@@ -149,6 +149,7 @@
     <ClCompile Include="C++基础.cpp" />
     <ClCompile Include="C++基础2.cpp" />
     <ClCompile Include="C++期中练习.cpp" />
+    <ClCompile Include="作业.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="cm.h" />
